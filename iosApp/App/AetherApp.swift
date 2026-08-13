@@ -64,7 +64,7 @@ struct AetherIOSApp: App {
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
                 .ignoresSafeArea()
         }
-        .onChange(of: scenePhase) { _, phase in
+        .onChange(of: scenePhase) { phase in
             switch phase {
             case .background:
                 SharedApplicationLifecycle.shared.enterBackground()
