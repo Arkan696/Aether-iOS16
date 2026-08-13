@@ -27,10 +27,10 @@ if ! meson introspect --buildoptions "$build_dir" >/dev/null 2>&1; then
     sdk=${PLATFORM_NAME:-iphonesimulator}
     case "$sdk" in
         iphoneos)
-            target_triple="arm64-apple-ios${IPHONEOS_DEPLOYMENT_TARGET:-17.0}"
+            target_triple="arm64-apple-ios${IPHONEOS_DEPLOYMENT_TARGET:-16.3}"
             ;;
         iphonesimulator)
-            target_triple="arm64-apple-ios${IPHONEOS_DEPLOYMENT_TARGET:-17.0}-simulator"
+            target_triple="arm64-apple-ios${IPHONEOS_DEPLOYMENT_TARGET:-16.3}-simulator"
             ;;
         *)
             echo "Unsupported Apple SDK for AetherIshRuntime: $sdk" >&2

@@ -21,7 +21,7 @@ kotlin {
 
     targets.withType<org.jetbrains.kotlin.gradle.plugin.mpp.KotlinNativeTarget>().configureEach {
         binaries.all {
-            freeCompilerArgs += "-Xoverride-konan-properties=minVersion.ios=17.0"
+            freeCompilerArgs += "-Xoverride-konan-properties=minVersion.ios=16.3"
         }
         binaries.framework {
             baseName = "AetherShared"
